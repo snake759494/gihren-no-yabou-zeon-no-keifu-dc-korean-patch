@@ -1,0 +1,25 @@
+# 게임 원본·산출물 (배포하지 않음)
+*.bin
+*.cue
+*.gdi
+*.chd
+*.xdelta
+*.PVR
+*.HMR
+*.EXE
+orig/
+build/
+work/
+text/
+
+# 글꼴·외부 실행 파일
+*.ttf
+*.otf
+*.bdf
+*.exe
+fonts/
+flycast/
+
+# 파이썬
+__pycache__/
+*.pyc

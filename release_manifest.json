@@ -1,0 +1,38 @@
+{
+ "version": "v1.0",
+ "date": "2026-12-27",
+ "game": "Kidou Senshi Gundam: Gihren no Yabou - Zeon no Keifu (Japan) / T-13305M / Dreamcast (bin/cue, 2 discs)",
+ "xdelta_options": "xdelta3 -e -f -s",
+ "discs": [
+  {
+   "disc": 1,
+   "asset": "Gihren_Zeon_no_Keifu_DC_KR_v1.0_Disc1.xdelta",
+   "asset_size": 365191767,
+   "asset_sha256": "3081838e22c79bb182d5dcaa7e71271c25e28e6466398c7442a2a4cb7ced9bf6",
+   "source_track3": "Kidou Senshi Gundam - Gihren no Yabou - Zeon no Keifu (Japan) (Disc 1) (Earth Federation Disc) (Track 3).bin",
+   "source_size": 1185760800,
+   "source_md5": "824455ae1d2c8fdc90bc80bac46b787b",
+   "source_sha1": "a91a207e7de986d359c5527663ee5717ac054e85",
+   "source_sha256": "86bb2541965e7adc77ee40327aa258c0e255affdf457621396c6e655fbb4bd31",
+   "output_size": 1185760800,
+   "output_md5": "c93d4490236427a3f737fc21812e986b",
+   "output_sha1": "0e3b4e57425f2c899453ed18e3c4625f681166d0",
+   "output_sha256": "772843010a626b5a12b7c2eb772d568e077159642048deaee853216a12a86223"
+  },
+  {
+   "disc": 2,
+   "asset": "Gihren_Zeon_no_Keifu_DC_KR_v1.0_Disc2.xdelta",
+   "asset_size": 370901537,
+   "asset_sha256": "30173415535c5cc49848c379927892ddd64b7258385ee6366020f510d9e7a17b",
+   "source_track3": "Kidou Senshi Gundam - Gihren no Yabou - Zeon no Keifu (Japan) (Disc 2) (Zeon Disc) (Track 3).bin",
+   "source_size": 1185760800,
+   "source_md5": "58851ddd4ff7ba10cc2623e598c3aaa7",
+   "source_sha1": "54eccf120e9a91fd9608f94ce289a9c5cae6fe5f",
+   "source_sha256": "2cc9509ae42078245b3097b32b1c0ea07da4d158081e4aeb09fd3acd51fe11ae",
+   "output_size": 1185760800,
+   "output_md5": "038c62ab2398db271aeffabd463a5691",
+   "output_sha1": "48fb2ef44a6096ed40b0aa11b2f5254f7ec3aac0",
+   "output_sha256": "9a922778f2f7a93fe2e2b4a077e7053bbdc3bafc08d3451b39d81fa158ed7013"
+  }
+ ]
+}
